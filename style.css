@@ -22,7 +22,6 @@ body {
     background-color: var(--pretoescuro);
     color: white;
     text-align: center;
-    height: 100vh;
 }
 
 #apresentacao h1 {
